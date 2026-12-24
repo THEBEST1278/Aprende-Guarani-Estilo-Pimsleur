@@ -168,7 +168,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b8fea65040` | kóva terere. | KO-va te-re-RE. | conversation: Esto es tereré. |  |
 | `6b2e23edaa` | upéva che angirũ. | u-PE-va she a-ngui-RUⁿ. | conversation: Ese es mi amigo. |  |
 | `96c0919fa2` | aha che rógape. | a-JA she RO-ga-pe. | conversation: Voy a mi casa. |  |
-| `1ce37a4a5f` | che kane'õgui! | she ka-ne'Oⁿ-gwi! | conversation: ¡Porque estoy {cansado/cansada}! |  |
+| `1ce37a4a5f` | che kane'õgui! | she ka-ne'Oⁿ-gwi! | conversation: ¡Porque estoy cansado! |  |
 
 ## Unidad 7 · Tereré y bebidas
 
@@ -220,7 +220,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `895c1f168f` | chediskulpa, ndaha'úi so'o. | she-dis-kul-PA, nda-ja'UI so'O. | conversation: Perdón, no como carne. |  |
 | `2459ddfdd9` | ndaipóri probléma. oĩ avei kesu ha avati. | ndai-PO-ri pro-BLE-ma. o-Iⁿ a-VEI ke-SU ja a-va-TI. | conversation: No hay problema. También hay queso y maíz. |  |
 | `c428898392` | heterei ko chipa! | je-te-REI ko shi-PA! | conversation: ¡Está muy rica esta chipa! |  |
-| `1f7dccadae` | nahániri, aguyje. che ryg̃uatã! | na-JA-ni-ri, a-guü-DYE. she rü-ngu-a-TAⁿ! | conversation: No, gracias. ¡Estoy {lleno/llena}! |  |
+| `1f7dccadae` | nahániri, aguyje. che ryg̃uatã! | na-JA-ni-ri, a-guü-DYE. she rü-ngu-a-TAⁿ! | conversation: No, gracias. ¡Estoy lleno! |  |
 
 ## Unidad 9 · En el mercado
 
@@ -305,14 +305,14 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cf389d9c2e` | moõguipa reju? | mo-Oⁿ-gwi-pa re-DYU? | ¿de dónde vienes? |  |
 | `882f115b4f` | aju Estados Unídosgui | a-DYU es-TA-dos u-NI-dos-gwi | vengo de Estados Unidos |  |
 | `d6a7af1345` | gui | gwi | example in the note for: vengo de Estados Unidos |  |
-| `bab7458da6` | nde paraguáyopa? | nde pa-ra-GUA-ü-o-pa? | ¿eres {>paraguayo/paraguaya}? (to a man) |  |
-| `535048d83e` | nde paraguáyapa? | nde pa-ra-GUA-ü-a-pa? | ¿eres {>paraguayo/paraguaya}? (to a woman) |  |
+| `bab7458da6` | nde paraguáyopa? | nde pa-ra-GUA-ü-o-pa? | ¿eres paraguayo? (to a man) |  |
+| `535048d83e` | nde paraguáyapa? | nde pa-ra-GUA-ü-a-pa? | ¿eres paraguaya? (to a woman) |  |
 | `f09e29a1dc` | moõpa reiko? | mo-Oⁿ-pa rei-KO? | ¿dónde vives? |  |
 | `8e8ba42422` | aiko Paraguaýpe | ai-KO pa-ra-gua-Ü-pe | vivo en Asunción |  |
 | `a3401f6e07` | mba'épepa remba'apo? | mba'E-pe-pa re-mba'a-PO? | ¿en qué trabajas? |  |
-| `fd641d3695` | che mbo'ehára | she mbo'e-JA-ra | soy {profesor/profesora} |  |
-| `609a566593` | mbo'e | mbo'E | example in the note for: soy {profesor/profesora} |  |
-| `13b1134603` | hára | JA-ra | example in the note for: soy {profesor/profesora} |  |
+| `fd641d3695` | che mbo'ehára | she mbo'e-JA-ra | soy profesor |  |
+| `609a566593` | mbo'e | mbo'E | example in the note for: soy profesor |  |
+| `13b1134603` | hára | JA-ra | example in the note for: soy profesor |  |
 | `d33598b57e` | che temimbo'e | she te-mi-mbo'E | soy estudiante |  |
 | `db1eaddc75` | mboýpa nde ary? | mbo-Ü-pa nde a-RÜ? | ¿cuántos años tienes? |  |
 | `f9ddf2104f` | areko mbohapypa ary | a-re-KO mbo-ja-pü-PA a-RÜ | tengo treinta años |  |
@@ -320,10 +320,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5db7895a89` | arandu | a-ra-NDU | example in the note for: estoy aprendiendo guaraní |  |
 | `f3072f7282` | che sy paraguáya | she sü pa-ra-GUA-ü-a | mi mamá es paraguaya |  |
 | `9f76c12056` | aju Estados Unídosgui. | a-DYU es-TA-dos u-NI-dos-gwi. | conversation: Vengo de Estados Unidos. |  |
-| `9a9e9d6d48` | ha reñe'ẽ guaraníme! nde paraguáyapa? | ja re-ñe'Eⁿ gua-ra-NI-me! nde pa-ra-GUA-ü-a-pa? | conversation: ¡Y hablas guaraní! ¿Eres {>paraguayo/paraguaya}? |  |
+| `9a9e9d6d48` | ha reñe'ẽ guaraníme! nde paraguáyapa? | ja re-ñe'Eⁿ gua-ra-NI-me! nde pa-ra-GUA-ü-a-pa? | conversation: ¡Y hablas guaraní! ¿Eres paraguaya? |  |
 | `77c82b35f1` | nahániri, che sy paraguáya. | na-JA-ni-ri, she sü pa-ra-GUA-ü-a. | conversation: No, mi mamá es paraguaya. |  |
 | `3bc25ff312` | iporã! mba'épepa remba'apo? | i-po-RAⁿ! mba'E-pe-pa re-mba'a-PO? | conversation: ¡Qué bien! ¿En qué trabajas? |  |
-| `39cab45637` | che mbo'ehára. ha nde? | she mbo'e-JA-ra. ja nde? | conversation: Soy {profesor/profesora}. ¿Y tú? |  |
+| `39cab45637` | che mbo'ehára. ha nde? | she mbo'e-JA-ra. ja nde? | conversation: Soy profesor. ¿Y tú? |  |
 | `ed0d0a74d1` | che temimbo'e. | she te-mi-mbo'E. | conversation: Soy estudiante. |  |
 
 ## Unidad 13 · Familia
@@ -345,8 +345,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b3db841a8c` | moõpa oĩ nde ryke? | mo-Oⁿ-pa o-Iⁿ nde rü-KE? | ¿dónde está tu hermana? (to a woman) |  |
 | `e6ed559cc9` | che jarýi | she dya-RÜI | mi abuela |  |
 | `7093ec330f` | che ramói | she ra-MOI | mi abuelo |  |
-| `4b220ea695` | che rembireko | she re-mbi-re-KO | mi {esposa/esposo} |  |
-| `08d9c104a0` | amendáma | a-me-NDA-ma | {estoy casado/estoy casada} |  |
+| `4b220ea695` | che rembireko | she re-mbi-re-KO | mi esposa |  |
+| `08d9c104a0` | amendáma | a-me-NDA-ma | estoy casado |  |
 | `a9f7bca973` | che angirũ | she a-ngui-RUⁿ | mi amigo |  |
 | `014aba83d0` | ã | aⁿ | example in the note for: mi amigo |  |
 | `0039e053bf` | irũ | i-RUⁿ | example in the note for: mi amigo |  |
@@ -354,8 +354,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `872c56ee03` | iporãiterei! mávapa kóva? | i-po-RAⁿI-te-rei! MA-va-pa KO-va? | conversation: ¡Qué maravilla! ¿Quién es este? |  |
 | `6d6f9ac75f` | upéva che ru, ha kóva che jarýi. | u-PE-va she ru, ja KO-va she dya-RÜI. | conversation: Ese es mi papá, y esta es mi abuela. |  |
 | `12a7032e71` | ha upéva? nde memby? | ja u-PE-va? nde me-MBÜ? | conversation: ¿Y ese? ¿Tu hijo? |  |
-| `ca2a6b678f` | heẽ, che ra'y! ha nde, remendámapa? | je-Eⁿ, she ra'Ü! ja nde, re-me-NDA-ma-pa? | conversation: ¡Sí, mi hijo! ¿Y tú, estás {>casado/casada}? |  |
-| `4779b652b9` | heẽ, amendáma. | je-Eⁿ, a-me-NDA-ma. | conversation: Sí, {estoy casado/estoy casada}. |  |
+| `ca2a6b678f` | heẽ, che ra'y! ha nde, remendámapa? | je-Eⁿ, she ra'Ü! ja nde, re-me-NDA-ma-pa? | conversation: ¡Sí, mi hijo! ¿Y tú, estás casada? |  |
+| `4779b652b9` | heẽ, amendáma. | je-Eⁿ, a-me-NDA-ma. | conversation: Sí, estoy casado. |  |
 | `d8b380b163` | Ñandejára tohovasa nde rogaygua! | ña-nde-DYA-ra to-jo-va-SA nde ro-ga-ü-GUA! | conversation: ¡Que Dios bendiga a tu familia! |  |
 
 ## Unidad 14 · En casa
@@ -486,28 +486,28 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Guaraní | Guía | Significado | Recorded |
 |---|---|---|---|---|
 | `db220174a3` | avy'a | a-vü'A | estoy feliz |  |
-| `1fa93d41eb` | che kane'õ | she ka-ne'Oⁿ | estoy {cansado/cansada} |  |
+| `1fa93d41eb` | che kane'õ | she ka-ne'Oⁿ | estoy cansado |  |
 | `16e1f9d7be` | che ropehýi | she ro-pe-JÜI | tengo sueño |  |
 | `5eb3366f08` | añembyasy | a-ñe-mbü-a-SÜ | estoy triste |  |
-| `f351579ddf` | che pochy | she po-SHÜ | estoy {enojado/enojada} |  |
+| `f351579ddf` | che pochy | she po-SHÜ | estoy enojado |  |
 | `8ae0355f23` | akyhyje | a-kü-jü-DYE | tengo miedo |  |
-| `506f64f544` | ajepy'apy | a-dye-pü'a-PÜ | estoy {preocupado/preocupada} |  |
-| `7ac8a77c39` | py'a | pü'A | example in the note for: estoy {preocupado/preocupada} |  |
+| `506f64f544` | ajepy'apy | a-dye-pü'a-PÜ | estoy preocupado |  |
+| `7ac8a77c39` | py'a | pü'A | example in the note for: estoy preocupado |  |
 | `f40bf0d581` | che kaigue | she kai-GWE | tengo flojera |  |
 | `9fc771ab06` | mba'épa ojehu ndéve? | mba'E-pa o-dye-JU NDE-ve? | ¿qué te pasa? |  |
 | `67447a55ac` | mba'eve | mba'e-VE | nada |  |
 | `ab4993fc0b` | rohechaga'u | ro-je-sha-ga'U | te extraño |  |
 | `72efc6aa83` | rohayhu | ro-ja-ü-JU | te quiero |  |
-| `7976ab2adf` | che kane'õ, ha ajepy'apy. | she ka-ne'Oⁿ, ja a-dye-pü'a-PÜ. | conversation: Estoy {cansado/cansada} y {preocupado/preocupada}. |  |
+| `7976ab2adf` | che kane'õ, ha ajepy'apy. | she ka-ne'Oⁿ, ja a-dye-pü'a-PÜ. | conversation: Estoy cansado y preocupado. |  |
 | `1fe0c12227` | amba'apo heta, ha ahechaga'u che sýpe. | a-mba'a-PO je-TA, ja a-je-sha-ga'U she SÜ-pe. | conversation: Trabajo mucho, y extraño a mi mamá. |  |
 | `82f19f620e` | ani rejepy'apy. jaterere! | a-NI re-dye-pü'a-PÜ. dya-te-re-RE! | conversation: No te preocupes. ¡Tomemos tereré! |  |
-| `8e341516c7` | aguyje, che angirũ. | a-guü-DYE, she a-ngui-RUⁿ. | conversation: Gracias, {>amigo mío/amiga mía}. |  |
+| `8e341516c7` | aguyje, che angirũ. | a-guü-DYE, she a-ngui-RUⁿ. | conversation: Gracias, amiga mía. |  |
 
 ## Unidad 20 · Salud
 
 | File name | Guaraní | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `5df6450b3f` | che rasy | she ra-SÜ | estoy {enfermo/enferma} |  |
+| `5df6450b3f` | che rasy | she ra-SÜ | estoy enfermo |  |
 | `c0286972a5` | che akãrasy | she a-kaⁿ-ra-SÜ | me duele la cabeza |  |
 | `08f2ef62e9` | akã | a-KAⁿ | example in the note for: me duele la cabeza |  |
 | `164aa1904c` | hasy | ja-SÜ | example in the note for: me duele la cabeza |  |
@@ -521,7 +521,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `09af18962f` | chepytyvõke! | she-pü-tü-VOⁿ-ke! | ¡ayúdame! |  |
 | `4f0eeb3a4e` | epytu'u | e-pü-tu'U | descansa |  |
 | `9cfb081455` | ekuera pya'e | e-kue-RA pü-a'E | que te mejores pronto |  |
-| `0dc06bc32a` | che rasy. che akãrasy. | she ra-SÜ. she a-kaⁿ-ra-SÜ. | conversation: Estoy {enfermo/enferma}. Me duele la cabeza. |  |
+| `0dc06bc32a` | che rasy. che akãrasy. | she ra-SÜ. she a-kaⁿ-ra-SÜ. | conversation: Estoy enfermo. Me duele la cabeza. |  |
 | `e7def680ac` | nde akãnundúpa? | nde a-kaⁿ-nu-NDU-pa? | conversation: ¿Tienes fiebre? |  |
 | `8f3d12ffa5` | heẽ, michĩmi. ha che hu'u. | je-Eⁿ, mi-SHIⁿ-mi. ja she ju'U. | conversation: Sí, un poco. Y tengo tos. |  |
 | `1b5676d854` | kóina pohã. epytu'u. | KOI-na po-JAⁿ. e-pü-tu'U. | conversation: Aquí hay remedio. Descansa. |  |
@@ -751,7 +751,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `aff80bef23` | aikova'ekue Luképe | ai-ko-va'e-KUE lu-KE-pe | hace tiempo viví en Luque |  |
 | `0fe6cbb322` | va'ekue | va'e-KUE | example in the note for: hace tiempo viví en Luque |  |
 | `328ac8d0ef` | ary ohasava'ekue | a-RÜ o-ja-sa-va'e-KUE | el año pasado |  |
-| `181015ae78` | che mitãme | she mi-TAⁿ-me | cuando era {niño/niña} |  |
+| `181015ae78` | che mitãme | she mi-TAⁿ-me | cuando era niño |  |
 | `d5f94fa20a` | ag̃uahẽramo | a-ngu-a-JEⁿ-ra-mo | acabo de llegar |  |
 | `9cf9b0f561` | aha kuri ñemuháme, ha ajogua chipa. | a-JA ku-RI ñe-mu-JA-me, ja a-dyo-GUA shi-PA. | conversation: Fui al mercado y compré chipa. |  |
 | `624dea5d70` | ha reke porãpa? | ja re-KE po-RAⁿ-pa? | conversation: ¿Y dormiste bien? |  |
@@ -833,7 +833,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `91cd91cf1b` | nde ha che | nde ja she | tú y yo |  |
 | `f833eb70cb` | ahase, ha katu ndaikatúi | a-ja-SE, ja ka-TU ndai-ka-TUI | quiero ir, pero no puedo |  |
 | `b4b221be8a` | kafépa térã terere? | ka-FE-pa TE-raⁿ te-re-RE? | ¿café o tereré? |  |
-| `e61a04a3f3` | che kane'õgui | she ka-ne'Oⁿ-gwi | porque estoy {cansado/cansada} |  |
+| `e61a04a3f3` | che kane'õgui | she ka-ne'Oⁿ-gwi | porque estoy cansado |  |
 | `49dae28684` | reipotárõ | rei-po-TA-roⁿ | si quieres |  |
 | `d42e4e2992` | rõ | roⁿ | example in the note for: si quieres |  |
 | `1760c74f98` | ag̃uahẽvo | a-ngu-a-JEⁿ-vo | cuando llegue |  |
@@ -842,7 +842,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e555b09558` | aha mboyve | a-JA mbo-ü-VE | antes de irme |  |
 | `d35d82e06c` | akaru rire | a-ka-RU ri-RE | después de comer |  |
 | `32b2c26436` | rejútapa ko pyhare? | re-DYU-ta-pa ko pü-ja-RE? | conversation: ¿Vendrás esta noche? |  |
-| `3e3ebcb300` | nahániri, che kane'õgui. | na-JA-ni-ri, she ka-ne'Oⁿ-gwi. | conversation: No, porque estoy {cansado/cansada}. |  |
+| `3e3ebcb300` | nahániri, che kane'õgui. | na-JA-ni-ri, she ka-ne'Oⁿ-gwi. | conversation: No, porque estoy cansado. |  |
 | `04df8827c8` | ha ko'ẽrõ? | ja ko'eⁿ-ROⁿ? | conversation: ¿Y mañana? |  |
 | `2e28440305` | ko'ẽrõ ikatu, akaru rire. | ko'eⁿ-ROⁿ i-ka-TU, a-ka-RU ri-RE. | conversation: Mañana se puede, después de comer. |  |
 | `62652a6226` | iporã! reipotárõ, jaterere. | i-po-RAⁿ! rei-po-TA-roⁿ, dya-te-re-RE. | conversation: ¡Bueno! Si quieres, tomamos tereré. |  |
