@@ -1,0 +1,430 @@
+// Una conversación corta por unidad (con la clave de la unidad en course.js), para las lecciones al
+// estilo Pimsleur.
+//   who: 'A' = el estudiante (con la voz que eligió), 'B' = la otra persona (la otra voz)
+//   {m|f} – la forma de quien habla; {>m|f} – una forma que depende de a quién se le habla
+//   D(quién, guaraní, significado en español). La guía sale de la escritura.
+// Un hablante nativo debe revisar cada frase: ver docs/REVIEW.md.
+(() => {
+const D = (who, th, en) => ({ who, th, en });
+
+window.DIALOGUES = {
+  'greetings': {
+    scene: 'Conoces al amigo de un amigo en Asunción.', you: 'la visita',
+    lines: [
+      D('B', 'mba\'éichapa!', '¡Hola!'),
+      D('A', 'iporã, ha nde?', 'Bien, ¿y tú?'),
+      D('B', 'aiko porã, aguyje. mba\'éichapa nde réra?', 'Me va bien, gracias. ¿Cómo te llamas?'),
+      D('A', 'che réra Sam. ha nde?', 'Me llamo Sam. ¿Y tú?'),
+      D('B', 'che réra Dani. avy\'a roikuaávo.', 'Me llamo Dani. Me alegra conocerte.'),
+      D('A', 'che avei. aguyje!', 'Yo también. ¡Gracias!'),
+      D('B', 'jajotopáta!', '¡Nos vemos luego!'),
+      D('A', 'jajoechapeve!', '¡Adiós!'),
+    ],
+  },
+  'getting-by': {
+    scene: 'En una tienda alguien te habla, un poco rápido.', you: 'la visita',
+    lines: [
+      D('B', 'reñe\'ẽpa guaraníme?', '¿Hablas guaraní?'),
+      D('A', 'aikuaa michĩmi guarani.', 'Sé un poquito de guaraní.'),
+      D('B', 'iporãiterei! mba\'épa reipota?', '¡Qué maravilla! ¿Qué quieres?'),
+      D('A', 'chediskulpa, nantendéi. eñe\'ẽ mbeguemi.', 'Perdón, no entiendo. Habla despacio, por favor.'),
+      D('B', 'mba\'épa reipota?', '¿Qué quieres?'),
+      D('A', 'ko\'ág̃a antende! aipota y.', '¡Ahora entiendo! Quiero agua.'),
+      D('B', 'néi. reñe\'ẽ porã!', 'Está bien. ¡Hablas bien!'),
+    ],
+  },
+  'numbers': {
+    scene: 'Cuentas los platos para un almuerzo familiar.', you: 'quien ayuda',
+    lines: [
+      D('B', 'mboýpa?', '¿Cuántos?'),
+      D('A', 'peteĩ, mokõi, mbohapy, irundy.', 'Uno, dos, tres, cuatro.'),
+      D('B', 'ha upéi?', '¿Y después?'),
+      D('A', 'po, poteĩ, pokõi, poapy.', 'Cinco, seis, siete, ocho.'),
+      D('B', 'ndaha\'éi upéicha. ere jeymi.', 'No es así. Dilo otra vez, por favor.'),
+      D('A', 'poteĩ, pokõi, poapy, porundy, pa!', '¡Seis, siete, ocho, nueve, diez!'),
+      D('B', 'iporãiterei!', '¡Qué maravilla!'),
+    ],
+  },
+  'money': {
+    scene: 'Compras pan en un almacén.', you: 'quien compra',
+    lines: [
+      D('A', 'mba\'éichapa! aipota mbujape.', '¡Hola! Quiero pan.'),
+      D('B', 'mboýpa reipota?', '¿Cuántos quieres?'),
+      D('A', 'mbohapy. mboýpa ovale?', 'Tres. ¿Cuánto cuesta?'),
+      D('B', 'pa su guarani.', 'Diez mil guaraníes.'),
+      D('A', 'hepyeterei! emboguejymi chéve.', '¡Es muy caro! Bájame un poco el precio.'),
+      D('B', 'nahániri, ndahepýi!', '¡No, no es caro!'),
+      D('A', 'néi, kóina pirapire.', 'Está bien, aquí está el dinero.'),
+    ],
+  },
+  'want-have-can': {
+    scene: 'Llegas a la casa de una vecina en un día de calor.', you: 'la visita',
+    lines: [
+      D('A', 'mba\'éichapa! ikatúpa aike?', '¡Hola! ¿Puedo pasar?'),
+      D('B', 'heẽ, ikatu! eguapy.', '¡Sí, se puede! Siéntate.'),
+      D('A', 'aguyje. reguerekópa y?', 'Gracias. ¿Tienes agua?'),
+      D('B', 'heẽ, areko y ro\'ysã.', 'Sí, tengo agua fría.'),
+      D('A', 'aguyje! oĩpa wifi ko\'ápe?', '¡Gracias! ¿Hay wifi aquí?'),
+      D('B', 'nahániri, ndaipóri.', 'No, no hay.'),
+      D('A', 'ndaipóri probléma.', 'No hay problema.'),
+    ],
+  },
+  'question-words': {
+    scene: 'Un niño curioso te hace preguntas.', you: 'tú',
+    lines: [
+      D('B', 'mba\'épa kóva?', '¿Qué es esto?'),
+      D('A', 'kóva terere.', 'Esto es tereré.'),
+      D('B', 'mávapa upéva?', '¿Quién es ese?'),
+      D('A', 'upéva che angirũ.', 'Ese es mi amigo.'),
+      D('B', 'moõpa reho?', '¿Adónde vas?'),
+      D('A', 'aha che rógape.', 'Voy a mi casa.'),
+      D('B', 'mba\'érepa?', '¿Por qué?'),
+      D('A', 'che kane\'õgui!', '¡Porque estoy {cansado|cansada}!'),
+    ],
+  },
+  'terere': {
+    scene: 'Un amigo tiene lista el agua fría y la guampa con yerba.', you: 'la visita',
+    lines: [
+      D('B', 'eguapy ko\'ápe. jaterere!', 'Siéntate aquí. ¡Tomemos tereré!'),
+      D('A', 'iporã! che y\'uhéi.', '¡Bueno! Tengo sed.'),
+      D('B', 'areko y ro\'ysã ha pohã ñana.', 'Tengo agua fría y yuyos.'),
+      D('A', 'heterei!', '¡Está muy rico!'),
+      D('B', 'reipotavépa?', '¿Quieres más?'),
+      D('A', 'heẽ, ambuémi.', 'Sí, otro, por favor.'),
+      D('B', 'ha ko\'ág̃a?', '¿Y ahora?'),
+      D('A', 'aguyje, oĩma.', 'Gracias, ya está.'),
+    ],
+  },
+  'food': {
+    scene: 'Almuerzo del domingo en casa de un amigo.', you: 'la visita',
+    lines: [
+      D('B', 'nde vare\'ápa?', '¿Tienes hambre?'),
+      D('A', 'heẽ, che vare\'a!', '¡Sí, tengo hambre!'),
+      D('B', 'jakaru! oĩ so\'o, mandi\'o ha chipa.', '¡Comamos! Hay carne, mandioca y chipa.'),
+      D('A', 'chediskulpa, ndaha\'úi so\'o.', 'Perdón, no como carne.'),
+      D('B', 'ndaipóri probléma. oĩ avei kesu ha avati.', 'No hay problema. También hay queso y maíz.'),
+      D('A', 'heterei ko chipa!', '¡Está muy rica esta chipa!'),
+      D('B', 'reipotavépa?', '¿Quieres más?'),
+      D('A', 'nahániri, aguyje. che ryg̃uatã!', 'No, gracias. ¡Estoy {lleno|llena}!'),
+    ],
+  },
+  'market': {
+    scene: 'Buscas una camisa en el mercado.', you: 'quien compra',
+    lines: [
+      D('B', 'mba\'épa reheka?', '¿Qué buscas?'),
+      D('A', 'aheka peteĩ kamísa.', 'Busco una camisa.'),
+      D('B', 'kóva ao po\'i. iporã!', 'Esta es de ao po\'i. ¡Es hermosa!'),
+      D('A', 'heẽ, ha katu tuichaiterei.', 'Sí, pero es demasiado grande.'),
+      D('B', 'ha kóva?', '¿Y esta?'),
+      D('A', 'kóva iporãve. mboýpa ovale?', 'Esta es mejor. ¿Cuánto cuesta?'),
+      D('B', 'ndahepýi: sa su.', 'No es cara: cien mil.'),
+      D('A', 'néi, araháta.', 'Está bien, me la llevo.'),
+    ],
+  },
+  'directions': {
+    scene: 'Le preguntas a alguien por dónde ir.', you: 'la visita',
+    lines: [
+      D('A', 'chediskulpa, akañy. moõpa oĩ ñemuha?', 'Disculpa, me perdí. ¿Dónde está el mercado?'),
+      D('B', 'oĩ ag̃ui. tereho ko tapépe.', 'Está cerca. Ve por esta calle.'),
+      D('A', 'ha upéi?', '¿Y después?'),
+      D('B', 'upéi, asúpe. oĩ tupao renondépe.', 'Después, a la izquierda. Está frente a la iglesia.'),
+      D('A', 'ikatúpa aha yvýrupi?', '¿Puedo ir a pie?'),
+      D('B', 'heẽ, naimombyrýi.', 'Sí, no está lejos.'),
+      D('A', 'aguyjevete!', '¡Muchas gracias!'),
+    ],
+  },
+  'transport': {
+    scene: 'Esperas el colectivo con alguien.', you: 'quien viaja',
+    lines: [
+      D('A', 'mba\'e órapepa osẽ kolektívo?', '¿A qué hora sale el colectivo?'),
+      D('B', 'a las ócho. moõpa reho?', 'A las ocho. ¿Adónde vas?'),
+      D('A', 'aha Paraguaýpe.', 'Voy a Asunción.'),
+      D('B', 'che avei! ema\'ẽ, oúma kolektívo.', '¡Yo también! Mira, ya viene el colectivo.'),
+      D('A', 'jaha!', '¡Vamos!'),
+      D('B', 'eha\'arõmi! aipota chipa.', '¡Espera un momento! Quiero chipa.'),
+      D('A', 'pya\'éke!', '¡Rápido!'),
+    ],
+  },
+  'about-you': {
+    scene: 'Una vecina empieza a conversar en la ronda de tereré.', you: 'tú',
+    lines: [
+      D('B', 'moõguipa reju?', '¿De dónde vienes?'),
+      D('A', 'aju Estados Unídosgui.', 'Vengo de Estados Unidos.'),
+      D('B', 'ha reñe\'ẽ guaraníme! nde {>paraguáyopa|paraguáyapa}?', '¡Y hablas guaraní! ¿Eres {>paraguayo|paraguaya}?'),
+      D('A', 'nahániri, che sy paraguáya.', 'No, mi mamá es paraguaya.'),
+      D('B', 'iporã! mba\'épepa remba\'apo?', '¡Qué bien! ¿En qué trabajas?'),
+      D('A', 'che mbo\'ehára. ha nde?', 'Soy {profesor|profesora}. ¿Y tú?'),
+      D('B', 'che temimbo\'e.', 'Soy estudiante.'),
+    ],
+  },
+  'family': {
+    scene: 'Un amigo te muestra fotos.', you: 'tú',
+    lines: [
+      D('B', 'ema\'ẽ, che rogaygua.', 'Mira, mi familia.'),
+      D('A', 'iporãiterei! mávapa kóva?', '¡Qué maravilla! ¿Quién es este?'),
+      D('B', 'upéva che ru, ha kóva che jarýi.', 'Ese es mi papá, y esta es mi abuela.'),
+      D('A', 'ha upéva? nde {>ra\'y|memby}?', '¿Y ese? ¿Tu hijo?'),
+      D('B', 'heẽ, che {ra\'y|memby}! ha nde, remendámapa?', '¡Sí, mi hijo! ¿Y tú, estás {>casado|casada}?'),
+      D('A', 'heẽ, amendáma.', 'Sí, {estoy casado|estoy casada}.'),
+      D('B', 'Ñandejára tohovasa nde rogaygua!', '¡Que Dios bendiga a tu familia!'),
+    ],
+  },
+  'home': {
+    scene: 'Llegas a casa de un amigo y no hay luz.', you: 'la visita',
+    lines: [
+      D('B', 'eike, eike! eguapymi.', '¡Pasa, pasa! Siéntate, por favor.'),
+      D('A', 'aguyje. iporã nde róga!', 'Gracias. ¡Tu casa es bonita!'),
+      D('B', 'aguyje, ha katu ndaipóri luz.', 'Gracias, pero no hay luz.'),
+      D('A', 'ndaipóri probléma. mba\'épa rejapo?', 'No hay problema. ¿Qué haces?'),
+      D('B', 'acosina hína.', 'Estoy cocinando.'),
+      D('A', 'roipytyvõta!', '¡Te ayudo!'),
+      D('B', 'néi, emyendy tata.', 'Bueno, enciende el fuego.'),
+    ],
+  },
+  'free-time': {
+    scene: 'Haces planes con un amigo para el fin de semana.', you: 'tú',
+    lines: [
+      D('B', 'mba\'épa nembovy\'a?', '¿Qué te alegra?'),
+      D('A', 'chembovy\'a purahéi. ha nde?', 'Me alegra la música. ¿Y a ti?'),
+      D('B', 'che añembosarái vakapípe. jahápa oñondive arapokõi?', 'Yo juego al fútbol. ¿Vamos juntos el sábado?'),
+      D('A', 'arapokõi ndarekói tiémpo.', 'El sábado no tengo tiempo.'),
+      D('B', 'ha arateĩ? jaha jajahu ysyrýpe.', '¿Y el domingo? Vamos a bañarnos en el río.'),
+      D('A', 'iporãiterei! jaha!', '¡Qué maravilla! ¡Vamos!'),
+    ],
+  },
+  'days': {
+    scene: 'Buscan un día para verse.', you: 'tú',
+    lines: [
+      D('B', 'ikatúpa reju arakõi?', '¿Puedes venir el lunes?'),
+      D('A', 'nahániri, arakõi amba\'apo.', 'No, el lunes trabajo.'),
+      D('B', 'ha ararundy?', '¿Y el miércoles?'),
+      D('A', 'ararundy ikatu.', 'El miércoles se puede.'),
+      D('B', 'ko árape araapy. ha upéicharõ, ko\'ẽrõ!', 'Hoy es martes. Entonces, ¡mañana!'),
+      D('A', 'upéicha! ko\'ẽrõ peve!', '¡Así es! ¡Hasta mañana!'),
+    ],
+  },
+  'telling-time': {
+    scene: 'Quedan en verse.', you: 'tú',
+    lines: [
+      D('A', 'mba\'e órapa?', '¿Qué hora es?'),
+      D('B', 'las trésma.', 'Ya son las tres.'),
+      D('A', 'tárdema! ahava\'erã.', '¡Ya es tarde! Tengo que irme.'),
+      D('B', 'jajotopátapa ko pyhare?', '¿Nos vemos esta noche?'),
+      D('A', 'heẽ. mba\'e órape?', 'Sí. ¿A qué hora?'),
+      D('B', 'a las ócho. ejúke voi!', 'A las ocho. ¡Ven temprano!'),
+      D('A', 'néi, a las ócho.', 'Está bien, a las ocho.'),
+    ],
+  },
+  'weather': {
+    scene: 'Llamas a un amigo que está en el Chaco.', you: 'tú',
+    lines: [
+      D('A', 'hakueterei ko árape!', '¡Hoy hace mucho calor!'),
+      D('B', 'ko\'ápe avei. kuarahy hatã.', 'Aquí también. El sol está fuerte.'),
+      D('A', 'okýtapa?', '¿Va a llover?'),
+      D('B', 'oiméne. yvytu hatã, ára vai ou hína.', 'Seguramente. El viento está fuerte, viene una tormenta.'),
+      D('A', 'ha pytũma!', '¡Y ya está oscuro!'),
+      D('B', 'upéicha. epyta nde rógape!', 'Así es. ¡Quédate en tu casa!'),
+    ],
+  },
+  'feelings': {
+    scene: 'Un amigo parece preocupado.', you: 'tú',
+    lines: [
+      D('A', 'mba\'épa ojehu ndéve?', '¿Qué te pasa?'),
+      D('B', 'che kane\'õ, ha ajepy\'apy.', 'Estoy {cansado|cansada} y {preocupado|preocupada}.'),
+      D('A', 'mba\'érepa?', '¿Por qué?'),
+      D('B', 'amba\'apo heta, ha ahechaga\'u che sýpe.', 'Trabajo mucho, y extraño a mi mamá.'),
+      D('A', 'ani rejepy\'apy. jaterere!', 'No te preocupes. ¡Tomemos tereré!'),
+      D('B', 'aguyje, che angirũ.', 'Gracias, {>amigo mío|amiga mía}.'),
+    ],
+  },
+  'health': {
+    scene: 'Te sientes mal y un amigo te pregunta.', you: 'quien está enfermo',
+    lines: [
+      D('B', 'mba\'épa ojehu ndéve?', '¿Qué te pasa?'),
+      D('A', 'che rasy. che akãrasy.', 'Estoy {enfermo|enferma}. Me duele la cabeza.'),
+      D('B', 'nde akãnundúpa?', '¿Tienes fiebre?'),
+      D('A', 'heẽ, michĩmi. ha che hu\'u.', 'Sí, un poco. Y tengo tos.'),
+      D('B', 'kóina pohã. epytu\'u.', 'Aquí hay remedio. Descansa.'),
+      D('A', 'aikotevẽpa peteĩ pohanohára?', '¿Necesito un doctor?'),
+      D('B', 'oiméne. ekuera pya\'e!', 'Seguramente. ¡Que te mejores pronto!'),
+    ],
+  },
+  'phone': {
+    scene: 'Te llama un amigo.', you: 'tú',
+    lines: [
+      D('A', 'mávapa oñe\'ẽ?', '¿Quién habla?'),
+      D('B', 'che ko, Dani! moõpa reime?', '¡Soy yo, Dani! ¿Dónde estás?'),
+      D('A', 'ndorohendúi!', '¡No te oigo!'),
+      D('B', 'moõpa reime?', '¿Dónde estás?'),
+      D('A', 'aime che rógape. opátama che batería.', 'Estoy en mi casa. Ya se me acaba la batería.'),
+      D('B', 'néi, emondo chéve marandu.', 'Bueno, mándame un mensaje.'),
+      D('A', 'heẽ. ñañomongetáta upéi!', 'Sí. ¡Hablamos después!'),
+    ],
+  },
+  'holidays': {
+    scene: 'La fiesta de cumpleaños de un amigo.', you: 'la visita',
+    lines: [
+      D('A', 'vy\'apavẽ nde arambotýre!', '¡Feliz cumpleaños!'),
+      D('B', 'aguyje! eike, eike!', '¡Gracias! ¡Pasa, pasa!'),
+      D('A', 'kóina, peteĩ jopói ndéve g̃uarã.', 'Toma, un regalo para ti.'),
+      D('B', 'che py\'aite guive, aguyje!', '¡Gracias, de todo corazón!'),
+      D('A', 'iporã ko vy\'aguasu!', '¡Qué linda está la fiesta!'),
+      D('B', 'jajerokýta pyhare pukukue!', '¡Bailaremos toda la noche!'),
+      D('A', 'vy\'aite!', '¡Qué alegría!'),
+    ],
+  },
+  'faith': {
+    scene: 'Domingo por la mañana, con un vecino en el portón.', you: 'tú',
+    lines: [
+      D('B', 'mba\'éichapa neko\'ẽ? moõpa reho?', '¡Buenos días! ¿Adónde vas?'),
+      D('A', 'aha tupaópe. rejusépa chendive?', 'Voy a la iglesia. ¿Quieres venir conmigo?'),
+      D('B', 'ndaikatúi. che sy hasy.', 'No puedo. Mi mamá está enferma.'),
+      D('A', 'aichejáranga! añembo\'éta hese.', '¡Ay, Dios mío! Voy a orar por ella.'),
+      D('B', 'aguyje. Tupã iporã.', 'Gracias. Dios es bueno.'),
+      D('A', 'añete. Ñandejára tanderovasa!', 'Es verdad. ¡Dios te bendiga!'),
+      D('B', 'amén! Ñandejára oipotárõ, ahátama ko\'ẽrõ.', '¡Amén! Si Dios quiere, voy mañana.'),
+    ],
+  },
+  'reactions': {
+    scene: 'Un amigo te cuenta una novedad.', you: 'tú',
+    lines: [
+      D('B', 'aháta Españape!', '¡Me voy a España!'),
+      D('A', 'añetépa?', '¿De verdad?'),
+      D('B', 'añete! amba\'apóta upépe.', '¡Es verdad! Voy a trabajar allá.'),
+      D('A', 'iporãiterei! ha katu mombyryeterei.', '¡Qué maravilla! Pero está muy lejos.'),
+      D('B', 'upéicha. rohechaga\'úta.', 'Así es. Te voy a extrañar.'),
+      D('A', 'che avei. eju jey pya\'e!', 'Yo también. ¡Vuelve pronto!'),
+      D('B', 'hi\'ãite!', '¡Ojalá!'),
+    ],
+  },
+  'places': {
+    scene: 'Un amigo te muestra el pueblo.', you: 'la visita',
+    lines: [
+      D('B', 'kóva táva mbyte.', 'Este es el centro.'),
+      D('A', 'iporã ko tenda! mba\'épa upéva?', '¡Qué lindo lugar! ¿Qué es eso?'),
+      D('B', 'upéva tupao, ha amoite oĩ mbo\'ehao.', 'Esa es la iglesia, y allá está la escuela.'),
+      D('A', 'ahechase ytororõ.', 'Quiero ver la cascada.'),
+      D('B', 'ko\'ẽrõ jaháta! oĩ ka\'aguýpe.', '¡Mañana vamos! Está en el bosque.'),
+      D('A', 'ha ko\'ág̃a? che vare\'a!', '¿Y ahora? ¡Tengo hambre!'),
+      D('B', 'amoite oĩ peteĩ karuha porã. jaha!', 'Allá hay un buen restaurante. ¡Vamos!'),
+    ],
+  },
+  'problems': {
+    scene: 'Algo salió mal en tu viaje.', you: 'tú',
+    lines: [
+      D('A', 'chepytyvõmi! areko peteĩ apañuãi.', '¡Ayúdame, por favor! Tengo un problema.'),
+      D('B', 'mba\'épa ojehu?', '¿Qué pasó?'),
+      D('A', 'amokañy che pirapire, ha ohóma kolektívo.', 'Perdí mi dinero, y el colectivo ya se fue.'),
+      D('B', 'aichejáranga! ha nde pumbyry?', '¡Ay, Dios mío! ¿Y tu teléfono?'),
+      D('A', 'oñembyai.', 'Se rompió.'),
+      D('B', 'ani rejepy\'apy. roipytyvõta.', 'No te preocupes. Yo te ayudo.'),
+      D('A', 'aguyjevete!', '¡Muchas gracias!'),
+    ],
+  },
+  'opinions': {
+    scene: 'Pruebas una bebida que preparó un amigo.', you: 'tú',
+    lines: [
+      D('B', 'mba\'épa nde ere? iporãpa?', '¿Tú qué dices? ¿Está bueno?'),
+      D('A', 'heẽ, ajohu porã! heterei.', '¡Sí, me gusta! Está muy rico.'),
+      D('B', 'che ndajohúi porã.', 'A mí no me gusta.'),
+      D('A', 'mba\'érepa?', '¿Por qué?'),
+      D('B', 'haku! ro\'ysã iporãve.', '¡Está caliente! Frío es mejor.'),
+      D('A', 'añete ere. che aimo\'ã upéicha avei.', 'Dices la verdad. Yo también lo creo.'),
+    ],
+  },
+  'legends': {
+    scene: 'De noche en el campo, se oye algo afuera.', you: 'la visita',
+    lines: [
+      D('A', 'mba\'épa upéva?', '¿Qué es eso?'),
+      D('B', 'oiméne Pombéro!', '¡Seguramente el Pombero!'),
+      D('A', 'mávapa Pombéro?', '¿Quién es el Pombero?'),
+      D('B', 'ou pyhare. che jarýi omombe\'u chéve.', 'Viene de noche. Mi abuela me contó.'),
+      D('A', 'nde reroviápa?', '¿Tú lo crees?'),
+      D('B', 'ndaroviái, ha katu akyhyje ichugui!', 'No lo creo, ¡pero le tengo miedo!'),
+      D('A', 'upéicharõ, eheja chupe petỹ!', 'Entonces, ¡déjale tabaco!'),
+    ],
+  },
+  'person-prefixes': {
+    scene: 'Te vas de una fiesta, y preguntan quién más se va.', you: 'tú',
+    lines: [
+      D('B', 'pehóta?', '¿Ustedes se van?'),
+      D('A', 'heẽ, ore roho ore rógape.', 'Sí, nosotros nos vamos a nuestra casa.'),
+      D('B', 'ha che?', '¿Y yo?'),
+      D('A', 'nde repyta ko\'ápe!', '¡Tú te quedas aquí!'),
+      D('B', 'nahániri! jaha opavave!', '¡No! ¡Vamos todos!'),
+      D('A', 'néi, jaha. ñande róga tuicha!', 'Está bien, vamos. ¡Nuestra casa es grande!'),
+    ],
+  },
+  'past-1': {
+    scene: 'Un amigo te pregunta por tu día.', you: 'tú',
+    lines: [
+      D('B', 'mba\'épa rejapo kuehe?', '¿Qué hiciste ayer?'),
+      D('A', 'aha kuri ñemuháme, ha ajogua chipa.', 'Fui al mercado y compré chipa.'),
+      D('B', 'ha reke porãpa?', '¿Y dormiste bien?'),
+      D('A', 'heẽ, ake porã. ha nde?', 'Sí, dormí bien. ¿Y tú?'),
+      D('B', 'che amba\'apo. ko\'ág̃a che vare\'a!', 'Yo trabajé. ¡Ahora tengo hambre!'),
+      D('A', 'che akarúma, ha katu jaha oñondive!', 'Yo ya comí, ¡pero vamos juntos!'),
+    ],
+  },
+  'future': {
+    scene: 'Planes para la semana que viene.', you: 'tú',
+    lines: [
+      D('B', 'mba\'épa rejapóta ko\'ẽrõ?', '¿Qué harás mañana?'),
+      D('A', 'aháta ahecha che jarýipe.', 'Visitaré a mi abuela.'),
+      D('B', 'mba\'éichapa rehóta?', '¿Cómo irás?'),
+      D('A', 'aháta kolektívope. nde rejútapa?', 'Iré en colectivo. ¿Tú vendrás?'),
+      D('B', 'nahániri, ndahamo\'ãi. ko\'ẽrõ amba\'apóta.', 'No, no iré. Mañana voy a trabajar.'),
+      D('A', 'jajotopáta sapy\'aitépe!', '¡Nos veremos pronto!'),
+    ],
+  },
+  'can-want-must': {
+    scene: 'Un amigo te invita a salir.', you: 'tú',
+    lines: [
+      D('B', 'rejusépa chendive ko pyhare?', '¿Quieres venir conmigo esta noche?'),
+      D('A', 'ahase, ha katu ko\'ẽrõ amba\'apova\'erã.', 'Quiero ir, pero mañana tengo que trabajar.'),
+      D('B', 'ha arapoteĩ? ikatúpa reju?', '¿Y el viernes? ¿Puedes venir?'),
+      D('A', 'arapoteĩ ikatu!', '¡El viernes se puede!'),
+      D('B', 'iporã! ñañe\'ẽta guaraníme.', '¡Qué bien! Hablaremos en guaraní.'),
+      D('A', 'heẽ, añemoaranduse!', '¡Sí, quiero aprender!'),
+    ],
+  },
+  'no-never': {
+    scene: 'Un amigo no puede creer lo que nunca probaste.', you: 'tú',
+    lines: [
+      D('B', 'reterere jepi?', '¿Sueles tomar tereré?'),
+      D('A', 'nahániri, araka\'eve!', '¡No, nunca!'),
+      D('B', 'añetépa? che akóinte aterere.', '¿De verdad? Yo siempre tomo tereré.'),
+      D('A', 'sapy\'ánte aipota kafe.', 'A veces quiero café.'),
+      D('B', 'ha chipa? re\'úmapa?', '¿Y chipa? ¿Ya comiste?'),
+      D('A', 'ne\'ĩra!', '¡Todavía no!'),
+      D('B', 'aichejáranga! jaha jajogua!', '¡Ay, Dios mío! ¡Vamos a comprar!'),
+    ],
+  },
+  'connectors': {
+    scene: 'Dices que no a una invitación, con cariño.', you: 'tú',
+    lines: [
+      D('B', 'rejútapa ko pyhare?', '¿Vendrás esta noche?'),
+      D('A', 'nahániri, che kane\'õgui.', 'No, porque estoy {cansado|cansada}.'),
+      D('B', 'ha ko\'ẽrõ?', '¿Y mañana?'),
+      D('A', 'ko\'ẽrõ ikatu, akaru rire.', 'Mañana se puede, después de comer.'),
+      D('B', 'iporã! reipotárõ, jaterere.', '¡Bueno! Si quieres, tomamos tereré.'),
+      D('A', 'néi! rohenóita ag̃uahẽvo.', '¡Está bien! Te llamo cuando llegue.'),
+    ],
+  },
+  'story': {
+    scene: 'Le cuentas a un amigo tu primer día en Paraguay.', you: 'quien cuenta',
+    lines: [
+      D('A', 'ñepyrũrã, akañy.', 'Primero, me perdí.'),
+      D('B', 'aichejáranga! ha upéi?', '¡Ay, Dios mío! ¿Y después?'),
+      D('A', 'sapy\'a, oñepyrũ oky!', '¡De repente, empezó a llover!'),
+      D('B', 'mba\'épa rejapo?', '¿Qué hiciste?'),
+      D('A', 'ajotopa peteĩ angirũme, ha roterere hendive.', 'Me encontré con un amigo, y tomé tereré con él.'),
+      D('B', 'iporãiterei!', '¡Qué maravilla!'),
+      D('A', 'ropuka heta. araka\'eve ndacheresaraimo\'ãi!', 'Nos reímos mucho. ¡Nunca lo olvidaré!'),
+    ],
+  },
+};
+
+// La guía de pronunciación sale de la escritura (app/lang.js: romanize) donde una frase no la trae.
+for (const d of Object.values(window.DIALOGUES)) for (const l of d.lines) l.rom = window.LANG.romanize(l.th);
+})();
