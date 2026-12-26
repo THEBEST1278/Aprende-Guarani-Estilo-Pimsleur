@@ -27,7 +27,8 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get('MMS_MODEL', 'facebook/mms-tts-grn')
-NOISE, NOISE_DURATION = 0.2, 0.2  # less random variation than the model's own 0.667 and 0.8: clearer speech
+NOISE = (0.2, 0.2)  # less random variation than the model's own: clearer speech, nearly always
+LIVELY = (0.667, 0.8)  # the model's own, for takes numbered over 100: now and then it gets a word the calm one can't
 RATE = 0.8  # slower than normal; the app compensates with playbackRate, see THAI_BASE_RATE in app.js
 FOLDERS = ('male', 'female')
 LETTERS = "A-Za-zÀ-ÖØ-öø-ÿĨĩŨũẼẽỸỹ\u0303'’"  # app/lang.js: notLetters
@@ -57,7 +58,6 @@ def init_worker():
     W['tok'] = AutoTokenizer.from_pretrained(MODEL)
     W['model'] = VitsModel.from_pretrained(MODEL).eval()
     W['model'].speaking_rate = RATE
-    W['model'].noise_scale, W['model'].noise_scale_duration = NOISE, NOISE_DURATION
     W['seeds'] = json.loads(SEEDS_FILE.read_text(encoding='utf-8')) if SEEDS_FILE.exists() else {}
     W['vocab'] = W['tok'].get_vocab()
     # Catch the predicted length of every input symbol, to know when each word is said.
@@ -86,6 +86,7 @@ def speak(text, seed):
     """16 kHz float audio and, per word, [start s, end s, end index in text]."""
     import numpy as np
     torch, tok, model, vocab = W['torch'], W['tok'], W['model'], W['vocab']
+    model.noise_scale, model.noise_scale_duration = LIVELY if seed > 100 else NOISE
     sr, hop = model.config.sampling_rate, int(np.prod(model.config.upsample_rates))  # audio samples per frame
     audio, words, t = [], [], 0.0
     for at, piece, pause in segments(text):
