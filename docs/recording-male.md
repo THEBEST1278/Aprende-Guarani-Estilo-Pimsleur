@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 711 recorded so far.
+For a man: these are the forms a man says. 0 of 727 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -896,3 +896,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2b5c2609a0` | guasu | gua-SU | name of g (letter) |  |
 | `d3803893bb` | ag̃ui | a-NGUI | name of g̃ (letter) |  |
 | `ffe47d123f` | óra | O-ra | name of r (letter) |  |
+
+## Short texts
+
+| File name | Guaraní | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `ca9ccd84bf` | ojepe'a | o-dye-pe'A | Letreros en la calle: Abierto |  |
+| `193df3fa15` | oñemboty ko ára | o-ñe-mbo-TÜ ko A-ra | Letreros en la calle: Cerrado hoy |  |
+| `3f36c41f28` | ñesẽha | ñe-SEⁿ-ja | Letreros en la calle: Salida |  |
+| `c39f3d634c` | báño | BA-ño | Letreros en la calle: Baño |  |
+| `744b221847` | farmásia | far-MA-si-a | Letreros en la calle: Farmacia |  |
+| `7f8fa9cf41` | mba'éichapa! chediskulpa, tárdema. | mba'EI-sha-pa! she-dis-kul-PA, TAR-de-ma. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `ea78be36f5` | oky heta. | o-KÜ je-TA. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `0b5ec4aba0` | aime kolektívope. | ai-ME ko-lek-TI-vo-pe. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `8bc1e6090e` | diez minútope ag̃uahẽta kaféme. | di-EZ mi-NU-to-pe a-ngu-a-JEⁿ-ta ka-FE-me. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `f01df709c7` | che vare'aiterei! jajotopáta! | she va-re'ai-te-REI! dya-dyo-to-PA-ta! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `5e6003c093` | peteĩ ára, Ana oho ñemuháme. | pe-te-Iⁿ A-ra, A-na o-JO ñe-mu-JA-me. | La billetera perdida: Un día, Ana fue al mercado. |  |
+| `e03bb1fcc2` | sapy'a he'i: "moõpa oĩ che viyetéra?" | sa-pü'A je'I: "mo-Oⁿ-pa o-Iⁿ she vi-ü-e-TE-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `c78acb474f` | ojepy'apy heta. | o-dye-pü'a-PÜ je-TA. | La billetera perdida: Estaba muy preocupada. |  |
+| `9e432096f4` | peteĩ kuimba'e he'i: "kóvapa nde viyetéra?" | pe-te-Iⁿ kui-mba'E je'I: "KO-va-pa nde vi-ü-e-TE-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `269b173841` | "heẽ! aguyje!" he'i Ana. | "je-Eⁿ! a-guü-DYE!" je'I A-na. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Ana. |  |
+| `c1d0c14f1e` | ipahápe ovy'a. "aguyje Ñandejárape!" | i-pa-JA-pe o-vü'A. "a-guü-DYE ña-nde-DYA-ra-pe!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

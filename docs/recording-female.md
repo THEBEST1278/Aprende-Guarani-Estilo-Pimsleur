@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 711 recorded so far.
+For a woman: these are the forms a woman says. 0 of 744 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -896,3 +896,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2b5c2609a0` | guasu | gua-SU | name of g (letter) |  |
 | `d3803893bb` | ag̃ui | a-NGUI | name of g̃ (letter) |  |
 | `ffe47d123f` | óra | O-ra | name of r (letter) |  |
+
+## Short texts
+
+| File name | Guaraní | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `ca9ccd84bf` | ojepe'a | o-dye-pe'A | Letreros en la calle: Abierto |  |
+| `193df3fa15` | oñemboty ko ára | o-ñe-mbo-TÜ ko A-ra | Letreros en la calle: Cerrado hoy |  |
+| `3f36c41f28` | ñesẽha | ñe-SEⁿ-ja | Letreros en la calle: Salida |  |
+| `c39f3d634c` | báño | BA-ño | Letreros en la calle: Baño |  |
+| `744b221847` | farmásia | far-MA-si-a | Letreros en la calle: Farmacia |  |
+| `ee29ea4f67` | mba'éichapa! che réra María. | mba'EI-sha-pa! she RE-ra ma-RI-a. | María se presenta: ¡Hola! Me llamo María. |  |
+| `60fd3c790d` | aiko Paraguaýpe. | ai-KO pa-ra-gua-Ü-pe. | María se presenta: Vivo en Asunción. |  |
+| `6afe8c64ed` | areko mbohapypa ary, ha che mbo'ehára. | a-re-KO mbo-ja-pü-PA a-RÜ, ja she mbo'e-JA-ra. | María se presenta: Tengo treinta años y soy maestra. |  |
+| `5dc286c05c` | amendáma, ha areko mokõi mitã. | a-me-NDA-ma, ja a-re-KO mo-KOⁿI mi-TAⁿ. | María se presenta: Estoy casada y tengo dos hijos. |  |
+| `ed35807bb0` | che avy'a purahéi ndive. | she a-vü'A pu-ra-JEI ndi-VE. | María se presenta: Me gustan las canciones. |  |
+| `0c60529704` | tereho ñemuháme. | te-re-JO ñe-mu-JA-me. | La lista de compras: Por favor, ve al mercado. |  |
+| `5ca3f24709` | ñaikotevẽ mbujape, kamby ha ryguasu rupi'a. | ñai-ko-te-VEⁿ mbu-dya-PE, ka-MBÜ ja rü-gua-SU ru-pi'A. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `3c1a37fb02` | ha peteĩ kilo tomáte. | ja pe-te-Iⁿ ki-LO to-MA-te. | La lista de compras: Y un kilo de tomates. |  |
+| `37fb90ded9` | ani rejogua pira: hepyeterei. | a-NI re-dyo-GUA pi-RA: je-pü-e-te-REI. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `b94c66a2cf` | aguyje! jajotopáta ko pyhare. | a-guü-DYE! dya-dyo-to-PA-ta ko pü-ja-RE. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `1340d5a665` | mba'éichapa! ko'ág̃a aime Encarnaciónpe. | mba'EI-sha-pa! ko'A-nga ai-ME en-kar-na-ki-ON-pe. | Un mensaje desde Encarnación: ¡Hola! Ahora estoy en Encarnación. |  |
+| `f6e4c78a5f` | peteĩha jey aju ko'ápe, ha iporãiterei. | pe-te-Iⁿ-ja dye-Ü a-DYU ko'A-pe, ja i-po-RAⁿI-te-rei. | Un mensaje desde Encarnación: Es mi primera vez aquí, y es muy bonito. |  |
+| `ca743d4db8` | kuehe aha muséope. | kue-JE a-JA mu-SE-o-pe. | Un mensaje desde Encarnación: Ayer fui al museo. |  |
+| `64d6e76a55` | tembi'u heterei, ha ndahepýi. | te-mbi'U je-te-REI, ja nda-je-PÜI. | Un mensaje desde Encarnación: La comida es muy buena y no es cara. |  |
+| `31f11cf7bb` | ko'ẽrõ okýta, upévare apyta hotélpe. | ko'eⁿ-ROⁿ o-KÜ-ta, u-PE-va-re a-pü-TA jo-TEL-pe. | Un mensaje desde Encarnación: Mañana va a llover, así que me quedo en el hotel. |  |
+| `8a8da4d681` | rohechaga'u! | ro-je-sha-ga'U! | Un mensaje desde Encarnación: ¡Te extraño! |  |
+| `b65c02e3ba` | mba'éichapa, che memby! mba'éichapa reime ko ára? | mba'EI-sha-pa, she me-MBÜ! mba'EI-sha-pa rei-ME ko A-ra? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `c41e6fc742` | nde sy he'i nde akãnundu. | nde sü je'I nde a-kaⁿ-nu-NDU. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `b30a1e4272` | e'u te ha eke heta. | e'U te ja e-KE je-TA. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `2f2e7090f8` | ani reho remba'apo ko'ẽrõ. | a-NI re-JO re-mba'a-PO ko'eⁿ-ROⁿ. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `d0b024beaf` | añembo'e nderehe. | a-ñe-mbo'E nde-re-JE. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `e3096f172b` | ekuera pya'e! Ñandejára tanderovasa! | e-kue-RA pü-a'E! ña-nde-DYA-ra ta-nde-ro-va-SA! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `5e6003c093` | peteĩ ára, Ana oho ñemuháme. | pe-te-Iⁿ A-ra, A-na o-JO ñe-mu-JA-me. | La billetera perdida: Un día, Ana fue al mercado. |  |
+| `e03bb1fcc2` | sapy'a he'i: "moõpa oĩ che viyetéra?" | sa-pü'A je'I: "mo-Oⁿ-pa o-Iⁿ she vi-ü-e-TE-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `c78acb474f` | ojepy'apy heta. | o-dye-pü'a-PÜ je-TA. | La billetera perdida: Estaba muy preocupada. |  |
+| `9e432096f4` | peteĩ kuimba'e he'i: "kóvapa nde viyetéra?" | pe-te-Iⁿ kui-mba'E je'I: "KO-va-pa nde vi-ü-e-TE-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `269b173841` | "heẽ! aguyje!" he'i Ana. | "je-Eⁿ! a-guü-DYE!" je'I A-na. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Ana. |  |
+| `c1d0c14f1e` | ipahápe ovy'a. "aguyje Ñandejárape!" | i-pa-JA-pe o-vü'A. "a-guü-DYE ña-nde-DYA-ra-pe!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
